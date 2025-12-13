@@ -1,4 +1,8 @@
 
+
+# ***<p style="text-align:center;">Te amo</p>***
+![Descripción de la imagen](quitze_gato_novia.png)
+
 # Práctica 4: Algoritmos de ordenamiento
 
 __Mencionar que todo metodo que toque se comento novia hermosa__
@@ -45,6 +49,3 @@ Linea
         (se hacen copias del arreglo original para organizarlos de 5 formas diferentes)
 
 
-
-# ***<p style="text-align:center;">Te amo</p>***
-![Descripción de la imagen](quitze_gato_novia.png)
